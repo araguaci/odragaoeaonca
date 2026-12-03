@@ -8,7 +8,7 @@
 
 A lei não alcança a Serra Verde. Ela já tinha sido vendida.
 
-Este é o capítulo de fechamento de arcos da série *O Dragão e a Onça* (**T-284**), atualização de dezembro de 2026. Fecha pendências abertas em capítulos anteriores (ids 1712, 1715, 1745, 1760) e acrescenta onze entradas ao corpus principal (IDs **2116–2119**, **2127–2132** e **2141**).
+Este é o capítulo de fechamento de arcos da série *O Dragão e a Onça* (**T-284**), atualização de dezembro de 2026. Fecha pendências abertas em capítulos anteriores (ids 1712, 1715, 1745, 1760) e acrescenta doze entradas ao corpus principal (IDs **2116–2119**, **2127–2132**, **2141** e **2150**).
 
 ## Arco 1: a lei que chegou 24 horas depois
 
@@ -55,7 +55,7 @@ Três formatos jurídicos, a mesma empresa.
 
 ## Arco 4: Santa Catarina ganha um polo
 
-**27 de outubro de 2026 (id 2141).** A United Imaging Healthcare anuncia em Joinville sua primeira fábrica na América Latina: ressonância magnética e radioterapia, R$ 535 mi. Soma-se à Neusoft Medical, anunciada em junho para Porto Belo (R$ 250 mi).
+**27 de outubro de 2026 (id 2141).** A United Imaging Healthcare anuncia em Joinville sua primeira fábrica na América Latina: ressonância magnética e radioterapia, R$ 535 mi. Soma-se à Neusoft Medical, anunciada em junho para Porto Belo (R$ 250 mi; id 2150).
 
 Duas fabricantes chinesas de imagem médica de alta complexidade no litoral norte catarinense em 2026. Equipamentos cuja demanda é, em boa parte, do SUS. Os incentivos estaduais não foram divulgados.
 
@@ -95,9 +95,9 @@ O Estado brasileiro legisla em reação, depois da transação.
 - [Maior obra do Novo PAC, leilão do túnel Santos-Guarujá atrai investimentos de R$ 6,8 bilhões](https://agenciagov.ebc.com.br/noticias/202509/maior-obra-do-novo-pac-leilao-do-tunel-santos-guaruja-atrai-investimentos-de-r-6-8-bilhoes) · Agência Gov · id 2131
 - [Após 1 século de espera, obras do Túnel Santos-Guarujá têm previsão](https://www.metropoles.com/sao-paulo/apos-1-seculo-de-espera-obras-do-tunel-santos-guaruja-tem-previsao) · Metrópoles · id 2132
 - [Chinesa planeja fábrica de R$ 535 milhões em SC](https://www.gazetadopovo.com.br/santa-catarina/united-imaging-fabrica-joinville/) · Gazeta do Povo · id 2141
-- [Neusoft investe R$ 250 mi em fábrica catarinense](https://www.baguete.com.br/noticias/neusoft-investe-r-250-mi-em-fabrica-catarinense) · Baguete · id 2141
+- [Neusoft investe R$ 250 mi em fábrica catarinense](https://www.baguete.com.br/noticias/neusoft-investe-r-250-mi-em-fabrica-catarinense) · Baguete · id 2150
 
-*Fechamento de arcos (dez/2026) da série O Dragão e a Onça. IDs 2116–2119 · 2127–2132 · 2141 · T-284. CC0 1.0 — Domínio Público.*
+*Fechamento de arcos (dez/2026) da série O Dragão e a Onça. IDs 2116–2119 · 2127–2132 · 2141 · 2150 · T-284. CC0 1.0 — Domínio Público.*
 
 *Dossiê completo: [https://odragaoeaonca.vercel.app/dragao-onca-fechamento-de-arcos.html](https://odragaoeaonca.vercel.app/dragao-onca-fechamento-de-arcos.html)*
 
