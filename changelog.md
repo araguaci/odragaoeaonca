@@ -7,6 +7,15 @@ Formato: data (ISO) → resumo → arquivos de fonte.
 
 ---
 
+## 2026-12-15 — Hub timeline/, README e catálogo com as 27 UFs
+
+| Ação | Arquivo | Descrição |
+|------|---------|-----------|
+| **Atualizado** | `timeline/index.html` | 23 capítulos, índice por UF (27), cards de Sun Tzu e Os Sete de Fora, X Articles 20–23. |
+| **Atualizado** | `README.md`, `CATALAGO.md` | Contagens, capítulos 19–23 e cobertura das 27 UFs por tipo. |
+
+---
+
 ## 2026-12-15 — 27 UFs mapeadas + X Article de fechamento do mapa
 
 | Ação | Arquivo | Descrição |
