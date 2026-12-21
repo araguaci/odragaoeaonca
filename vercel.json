@@ -16,5 +16,342 @@
       "source": "/dragao-onca-:slug.webp",
       "destination": "/public/dragao-onca-:slug.webp"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://www.lawfare.site/dragao-onca/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://www.lawfare.site/dragao-onca/",
+      "permanent": true
+    },
+    {
+      "source": "/artigos/viewer.html",
+      "destination": "https://www.lawfare.site/dragao-onca/viewer/",
+      "permanent": true
+    },
+    {
+      "source": "/design-system.html",
+      "destination": "https://www.lawfare.site/dragao-onca/design-system/",
+      "permanent": true
+    },
+    {
+      "source": "/docs/China-Agro.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/China-Agro.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/docs/China-Garimpo.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/China-Garimpo.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/docs/China-LIDE-Doria.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/China-LIDE-Doria.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/docs/China-Ouro.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/China-Ouro.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/docs/relacoes-brasil-china-old.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/relacoes-brasil-china-old.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-amapa.html",
+      "destination": "https://www.lawfare.site/dragao-onca/amapa/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-amazonas.html",
+      "destination": "https://www.lawfare.site/dragao-onca/amazonas/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-amazonia-legal.html",
+      "destination": "https://www.lawfare.site/dragao-onca/amazonia-legal/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-bahia.html",
+      "destination": "https://www.lawfare.site/dragao-onca/bahia/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-braco-diplomatico.html",
+      "destination": "https://www.lawfare.site/dragao-onca/braco-diplomatico/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-braco-juridico.html",
+      "destination": "https://www.lawfare.site/dragao-onca/braco-juridico/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-brasil-federal.html",
+      "destination": "https://www.lawfare.site/dragao-onca/brasil-federal/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-fechamento-de-arcos.html",
+      "destination": "https://www.lawfare.site/dragao-onca/fechamento-de-arcos/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-goias.html",
+      "destination": "https://www.lawfare.site/dragao-onca/goias/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-minas-gerais.html",
+      "destination": "https://www.lawfare.site/dragao-onca/minas-gerais/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-nordeste-atlantico.html",
+      "destination": "https://www.lawfare.site/dragao-onca/nordeste-atlantico/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-para.html",
+      "destination": "https://www.lawfare.site/dragao-onca/para/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-parana.html",
+      "destination": "https://www.lawfare.site/dragao-onca/parana/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-pl2780.html",
+      "destination": "https://www.lawfare.site/dragao-onca/pl2780/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-rio-grande-do-sul.html",
+      "destination": "https://www.lawfare.site/dragao-onca/rio-grande-do-sul/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-rj.html",
+      "destination": "https://www.lawfare.site/dragao-onca/rj/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-rs-es-ranking-nacional.html",
+      "destination": "https://www.lawfare.site/dragao-onca/rs-es-ranking-nacional/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-santa-catarina.html",
+      "destination": "https://www.lawfare.site/dragao-onca/santa-catarina/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-sao-paulo.html",
+      "destination": "https://www.lawfare.site/dragao-onca/sao-paulo/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-sintese-final-cross-state.html",
+      "destination": "https://www.lawfare.site/dragao-onca/sintese-final-cross-state/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-sintese.html",
+      "destination": "https://www.lawfare.site/dragao-onca/sintese/",
+      "permanent": true
+    },
+    {
+      "source": "/dragao-onca-suntzu.html",
+      "destination": "https://www.lawfare.site/dragao-onca/suntzu/",
+      "permanent": true
+    },
+    {
+      "source": "/index.legacy.html",
+      "destination": "https://www.lawfare.site/dragao-onca/",
+      "permanent": true
+    },
+    {
+      "source": "/index.prev.html",
+      "destination": "https://www.lawfare.site/dragao-onca/",
+      "permanent": true
+    },
+    {
+      "source": "/odragaoeaonca.html",
+      "destination": "https://www.lawfare.site/dragao-onca/",
+      "permanent": true
+    },
+    {
+      "source": "/public/amazonas-china.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/amazonas-china.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/public/bahia-china.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/bahia-china.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/public/goias-china.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/goias-china.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/public/minas-gerais-china.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/minas-gerais-china.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/public/para-china.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/para-china.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/public/parana-china.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/parana-china.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/public/relacoes-brasil-china.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/relacoes-brasil-china.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/public/rio-grande-do-sul-china.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/rio-grande-do-sul-china.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/public/sao-paulo-china.pdf",
+      "destination": "https://www.lawfare.site/dragao-onca/arquivos/sao-paulo-china.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/timeline",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/index.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-amapa.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-amapa/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-amazonas.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-amazonas/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-amazonia-legal.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-amazonia-legal/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-bahia.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-bahia/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-braco-diplomatico.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-braco-diplomatico/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-braco-juridico.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-braco-juridico/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-brasil-federal.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-brasil-federal/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-fechamento-de-arcos.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-fechamento-de-arcos/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-goias.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-goias/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-minas-gerais.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-minas-gerais/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-nordeste-atlantico.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-nordeste-atlantico/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-para.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-para/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-parana.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-parana/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-pl2780.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-pl2780/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-rio-grande-do-sul.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-rio-grande-do-sul/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-rj.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-rj/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-rs-es-ranking.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-rs-es-ranking/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-santa-catarina.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-santa-catarina/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-sao-paulo.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-sao-paulo/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-sintese-final.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-sintese-final/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/timeline-sintese.html",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline-sintese/",
+      "permanent": true
+    }
   ]
 }
