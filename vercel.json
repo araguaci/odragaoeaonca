@@ -24,6 +24,11 @@
       "permanent": true
     },
     {
+      "source": "/index.html",
+      "destination": "https://www.lawfare.site/dragao-onca/",
+      "permanent": true
+    },
+    {
       "source": "/artigos/viewer.html",
       "destination": "https://www.lawfare.site/dragao-onca/viewer/",
       "permanent": true
@@ -235,6 +240,11 @@
     },
     {
       "source": "/timeline/",
+      "destination": "https://www.lawfare.site/dragao-onca/timeline/",
+      "permanent": true
+    },
+    {
+      "source": "/timeline/index.html",
       "destination": "https://www.lawfare.site/dragao-onca/timeline/",
       "permanent": true
     },
